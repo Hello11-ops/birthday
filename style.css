@@ -1,0 +1,88 @@
+/*Done */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to right, #f3d53e, #f05e98);
+  text-align: center;
+  color: #9f0753;
+  overflow-x: hidden;
+}
+
+/* Countdown */
+#countdown-container {
+  margin-top: 20vh;
+}
+#countdown {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* Birthday Message */
+#birthday-message {
+  margin-top: 5vh;
+  animation: fadeIn 2s ease-in-out;
+}
+.hidden {
+  display: none;
+}
+
+/* Slideshow */
+.slideshow-container {
+  position: relative;
+  display: flex;
+  justify-content: center;  /* centers horizontally */
+  margin-top: 20px;
+  padding-left: 260px;
+}
+
+#slideshow {
+  width: 460px;   /* set slideshow size */
+  height: 420px;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+#slideshow img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: none;
+}
+
+#slideshow img.active {
+  display: block;
+}
+
+.slide {
+  width: 250px;
+  height: 250px;
+  border-radius: 20px;
+  margin: 10px;
+  display: none;
+  box-shadow: 0 4px 10px rgb(0, 0, 0);
+}
+
+/* Balloons */
+.balloon {
+  position: absolute;
+  bottom: -100px;
+  width: 40px;
+  height: 60px;
+  background: pink;
+  border-radius: 50% 50% 50% 50%;
+  animation: floatUp 10s linear infinite;
+}
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-120vh); opacity: 0; }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
